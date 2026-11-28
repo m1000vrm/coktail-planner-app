@@ -1,0 +1,1359 @@
+{
+  "_info": "Catálogo de recetas. Cantidades POR TRAGO en la unidad base del ingrediente (ver data/ingredients.json). 'photo' acepta una ruta en assets/photos/; si está vacío, usa la ilustración vectorial.",
+  "recipes": [
+    {
+      "id": "mojito",
+      "name": "Mojito clásico",
+      "type": "alcohol",
+      "photo": "assets/photos/mojito.webp",
+      "description": "Refrescante y herbal: ron blanco, menta fresca, limón y un toque de agua con gas.",
+      "glass": "highball",
+      "tools": [
+        "macerador",
+        "jigger",
+        "cuchara"
+      ],
+      "garnish": "Ramita de menta y rodaja de limón.",
+      "ingredients": [
+        {
+          "id": "ron_blanco",
+          "qty": 50
+        },
+        {
+          "id": "jugo_limon",
+          "qty": 25
+        },
+        {
+          "id": "jarabe_simple",
+          "qty": 20
+        },
+        {
+          "id": "menta",
+          "qty": 8
+        },
+        {
+          "id": "agua_gas",
+          "qty": 60
+        },
+        {
+          "id": "hielo",
+          "qty": 180
+        },
+        {
+          "id": "ramita_menta",
+          "qty": 1
+        },
+        {
+          "id": "rodaja_limon",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Macera suavemente la menta con el jarabe y el jugo de limón en el vaso.",
+        "Agrega el ron y llena el vaso de hielo.",
+        "Completa con agua con gas y mezcla de abajo hacia arriba con la cuchara bailarina.",
+        "Decora con la ramita de menta y la rodaja de limón."
+      ],
+      "visual": {
+        "top": "#E9F5D9",
+        "bottom": "#B9DE9A",
+        "garnish": [
+          "mint",
+          "lime"
+        ],
+        "straw": true
+      }
+    },
+    {
+      "id": "margarita",
+      "name": "Margarita",
+      "type": "alcohol",
+      "photo": "assets/photos/margarita.webp",
+      "description": "El clásico mexicano: tequila, licor de naranja y limón, con borde de sal.",
+      "glass": "margarita",
+      "tools": [
+        "coctelera",
+        "jigger",
+        "colador"
+      ],
+      "garnish": "Borde de sal y rodaja de limón.",
+      "ingredients": [
+        {
+          "id": "tequila",
+          "qty": 50
+        },
+        {
+          "id": "triple_sec",
+          "qty": 25
+        },
+        {
+          "id": "jugo_limon",
+          "qty": 25
+        },
+        {
+          "id": "jarabe_simple",
+          "qty": 10
+        },
+        {
+          "id": "sal",
+          "qty": 3
+        },
+        {
+          "id": "hielo",
+          "qty": 150
+        },
+        {
+          "id": "rodaja_limon",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Escarcha el borde de la copa con limón y sal.",
+        "Agita en la coctelera con hielo el tequila, el licor de naranja, el jugo de limón y el jarabe.",
+        "Cuela en la copa.",
+        "Decora con una rodaja de limón."
+      ],
+      "visual": {
+        "top": "#F4F6C8",
+        "bottom": "#D9E58C",
+        "garnish": [
+          "lime"
+        ],
+        "rim": "salt"
+      }
+    },
+    {
+      "id": "pina_colada",
+      "name": "Piña Colada",
+      "type": "alcohol",
+      "photo": "assets/photos/pina_colada.webp",
+      "description": "Cremosa y tropical: ron, crema de coco y jugo de piña licuados con hielo.",
+      "glass": "hurricane",
+      "tools": [
+        "licuadora",
+        "jigger"
+      ],
+      "garnish": "Triángulo de piña y cereza.",
+      "ingredients": [
+        {
+          "id": "ron_blanco",
+          "qty": 50
+        },
+        {
+          "id": "crema_coco",
+          "qty": 45
+        },
+        {
+          "id": "jugo_pina",
+          "qty": 90
+        },
+        {
+          "id": "hielo",
+          "qty": 200
+        },
+        {
+          "id": "rodaja_pina",
+          "qty": 1
+        },
+        {
+          "id": "cereza",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Licúa el ron, la crema de coco y el jugo de piña con el hielo hasta que quede cremoso.",
+        "Sirve en la copa hurricane.",
+        "Decora con el triángulo de piña y la cereza."
+      ],
+      "visual": {
+        "top": "#FFF7E3",
+        "bottom": "#F6DE9E",
+        "garnish": [
+          "pineapple",
+          "cherry"
+        ],
+        "straw": true,
+        "frozen": true
+      }
+    },
+    {
+      "id": "gin_tonic",
+      "name": "Gin tonic",
+      "type": "alcohol",
+      "photo": "assets/photos/gin_tonic.webp",
+      "description": "Elegante y burbujeante: ginebra con agua tónica bien fría, limón y romero.",
+      "glass": "balon",
+      "tools": [
+        "jigger",
+        "cuchara"
+      ],
+      "garnish": "Rodaja de limón y ramita de romero.",
+      "ingredients": [
+        {
+          "id": "gin",
+          "qty": 50
+        },
+        {
+          "id": "agua_tonica",
+          "qty": 150
+        },
+        {
+          "id": "hielo",
+          "qty": 200
+        },
+        {
+          "id": "rodaja_limon",
+          "qty": 1
+        },
+        {
+          "id": "romero",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Llena la copa balón de hielo y deja que se enfríe.",
+        "Agrega la ginebra.",
+        "Vierte la tónica despacio, por la cuchara bailarina, para conservar las burbujas.",
+        "Decora con la rodaja de limón y el romero."
+      ],
+      "visual": {
+        "top": "#F1F8F6",
+        "bottom": "#D3ECE6",
+        "garnish": [
+          "lime",
+          "rosemary"
+        ],
+        "bubbles": true
+      }
+    },
+    {
+      "id": "daiquiri_fresa",
+      "name": "Daiquiri de fresa",
+      "type": "alcohol",
+      "photo": "assets/photos/daiquiri_fresa.webp",
+      "description": "Frutal y frozen: ron blanco, fresas frescas y limón licuados con hielo.",
+      "glass": "coupe",
+      "tools": [
+        "licuadora",
+        "jigger"
+      ],
+      "garnish": "Fresa entera en el borde.",
+      "ingredients": [
+        {
+          "id": "ron_blanco",
+          "qty": 50
+        },
+        {
+          "id": "jugo_limon",
+          "qty": 25
+        },
+        {
+          "id": "jarabe_simple",
+          "qty": 15
+        },
+        {
+          "id": "fresas",
+          "qty": 100
+        },
+        {
+          "id": "hielo",
+          "qty": 150
+        },
+        {
+          "id": "fresa_deco",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Licúa las fresas, el ron, el jugo de limón y el jarabe con el hielo.",
+        "Sirve en la copa coupé fría.",
+        "Decora con una fresa en el borde."
+      ],
+      "visual": {
+        "top": "#FF9C9C",
+        "bottom": "#E8435A",
+        "garnish": [
+          "strawberry"
+        ],
+        "frozen": true
+      }
+    },
+    {
+      "id": "moscow_mule",
+      "name": "Moscow Mule",
+      "type": "alcohol",
+      "photo": "assets/photos/moscow_mule.webp",
+      "description": "Picante y refrescante: vodka, ginger beer y limón en taza de cobre.",
+      "glass": "mule",
+      "tools": [
+        "jigger",
+        "cuchara"
+      ],
+      "garnish": "Gajo de limón y ramita de menta.",
+      "ingredients": [
+        {
+          "id": "vodka",
+          "qty": 50
+        },
+        {
+          "id": "jugo_limon",
+          "qty": 15
+        },
+        {
+          "id": "ginger_beer",
+          "qty": 120
+        },
+        {
+          "id": "hielo",
+          "qty": 180
+        },
+        {
+          "id": "gajo_limon",
+          "qty": 1
+        },
+        {
+          "id": "ramita_menta",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Llena la taza de cobre con hielo.",
+        "Agrega el vodka y el jugo de limón.",
+        "Completa con ginger beer y mezcla suavemente.",
+        "Decora con el gajo de limón y la menta."
+      ],
+      "visual": {
+        "top": "#F7EFD8",
+        "bottom": "#E9D49E",
+        "garnish": [
+          "mint",
+          "lime"
+        ]
+      }
+    },
+    {
+      "id": "tequila_sunrise",
+      "name": "Tequila Sunrise",
+      "type": "alcohol",
+      "photo": "assets/photos/tequila_sunrise.webp",
+      "description": "Un atardecer en el vaso: tequila, jugo de naranja y granadina en capas.",
+      "glass": "highball",
+      "tools": [
+        "jigger",
+        "cuchara"
+      ],
+      "garnish": "Rodaja de naranja y cereza.",
+      "ingredients": [
+        {
+          "id": "tequila",
+          "qty": 45
+        },
+        {
+          "id": "jugo_naranja",
+          "qty": 90
+        },
+        {
+          "id": "granadina",
+          "qty": 15
+        },
+        {
+          "id": "hielo",
+          "qty": 180
+        },
+        {
+          "id": "rodaja_naranja",
+          "qty": 1
+        },
+        {
+          "id": "cereza",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Llena el vaso de hielo y agrega el tequila y el jugo de naranja.",
+        "Vierte la granadina despacio por el borde para que baje al fondo.",
+        "No mezcles, para mantener el degradado.",
+        "Decora con la naranja y la cereza."
+      ],
+      "visual": {
+        "top": "#FFC24A",
+        "bottom": "#E8434F",
+        "garnish": [
+          "orange",
+          "cherry"
+        ],
+        "straw": true
+      }
+    },
+    {
+      "id": "cuba_libre",
+      "name": "Cuba Libre",
+      "type": "alcohol",
+      "photo": "assets/photos/cuba_libre.webp",
+      "description": "Sencillo y popular: ron oscuro, refresco de cola y un toque de limón.",
+      "glass": "highball",
+      "tools": [
+        "jigger"
+      ],
+      "garnish": "Gajo de limón.",
+      "ingredients": [
+        {
+          "id": "ron_oscuro",
+          "qty": 50
+        },
+        {
+          "id": "refresco_cola",
+          "qty": 120
+        },
+        {
+          "id": "jugo_limon",
+          "qty": 10
+        },
+        {
+          "id": "hielo",
+          "qty": 180
+        },
+        {
+          "id": "gajo_limon",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Llena el vaso de hielo.",
+        "Agrega el ron y el jugo de limón.",
+        "Completa con el refresco de cola y mezcla suavemente.",
+        "Decora con el gajo de limón."
+      ],
+      "visual": {
+        "top": "#8A4B2A",
+        "bottom": "#3B1A0E",
+        "garnish": [
+          "lime"
+        ],
+        "bubbles": true,
+        "straw": true
+      }
+    },
+    {
+      "id": "caipirinha",
+      "name": "Caipiriña",
+      "type": "alcohol",
+      "photo": "assets/photos/caipirinha.webp",
+      "description": "La joya brasileña: cachaza, limón macerado con azúcar y hielo picado.",
+      "glass": "rocks",
+      "tools": [
+        "macerador",
+        "tabla"
+      ],
+      "garnish": "El propio limón macerado.",
+      "ingredients": [
+        {
+          "id": "cachaca",
+          "qty": 60
+        },
+        {
+          "id": "limon",
+          "qty": 1
+        },
+        {
+          "id": "azucar",
+          "qty": 15
+        },
+        {
+          "id": "hielo",
+          "qty": 180
+        }
+      ],
+      "steps": [
+        "Corta el limón en gajos y quítale el centro blanco.",
+        "Macera el limón con el azúcar en el vaso.",
+        "Llena con hielo picado y agrega la cachaza.",
+        "Mezcla bien y sirve."
+      ],
+      "visual": {
+        "top": "#F2F7DC",
+        "bottom": "#CFE59A",
+        "garnish": [
+          "lime"
+        ]
+      }
+    },
+    {
+      "id": "aperol_spritz",
+      "name": "Aperol Spritz",
+      "type": "alcohol",
+      "photo": "assets/photos/aperol_spritz.webp",
+      "description": "Aperitivo italiano: Aperol, espumoso y agua con gas, ligero y burbujeante.",
+      "glass": "vino",
+      "tools": [
+        "jigger",
+        "cuchara"
+      ],
+      "garnish": "Rodaja de naranja.",
+      "ingredients": [
+        {
+          "id": "prosecco",
+          "qty": 90
+        },
+        {
+          "id": "aperol",
+          "qty": 60
+        },
+        {
+          "id": "agua_gas",
+          "qty": 30
+        },
+        {
+          "id": "hielo",
+          "qty": 150
+        },
+        {
+          "id": "rodaja_naranja",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Llena la copa de vino con hielo.",
+        "Agrega el espumoso y después el Aperol.",
+        "Completa con un toque de agua con gas.",
+        "Decora con la rodaja de naranja."
+      ],
+      "visual": {
+        "top": "#FFB15C",
+        "bottom": "#F26B2A",
+        "garnish": [
+          "orange"
+        ],
+        "bubbles": true
+      }
+    },
+    {
+      "id": "sex_on_the_beach",
+      "name": "Sex on the Beach",
+      "type": "alcohol",
+      "photo": "assets/photos/sex_on_the_beach.webp",
+      "description": "Dulce y frutal: vodka, licor de durazno, naranja y arándano.",
+      "glass": "highball",
+      "tools": [
+        "coctelera",
+        "jigger"
+      ],
+      "garnish": "Rodaja de naranja.",
+      "ingredients": [
+        {
+          "id": "vodka",
+          "qty": 40
+        },
+        {
+          "id": "licor_durazno",
+          "qty": 20
+        },
+        {
+          "id": "jugo_naranja",
+          "qty": 60
+        },
+        {
+          "id": "jugo_arandano",
+          "qty": 60
+        },
+        {
+          "id": "hielo",
+          "qty": 180
+        },
+        {
+          "id": "rodaja_naranja",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Agita el vodka, el licor de durazno y el jugo de naranja con hielo.",
+        "Sirve en vaso alto con hielo.",
+        "Vierte el jugo de arándano por encima para crear capas.",
+        "Decora con la rodaja de naranja."
+      ],
+      "visual": {
+        "top": "#FFB44D",
+        "bottom": "#D8344F",
+        "garnish": [
+          "orange"
+        ],
+        "straw": true
+      }
+    },
+    {
+      "id": "cosmopolitan",
+      "name": "Cosmopolitan",
+      "type": "alcohol",
+      "photo": "assets/photos/cosmopolitan.webp",
+      "description": "Sofisticado y rosado: vodka, licor de naranja, arándano y limón.",
+      "glass": "coupe",
+      "tools": [
+        "coctelera",
+        "jigger",
+        "colador"
+      ],
+      "garnish": "Cáscara de naranja.",
+      "ingredients": [
+        {
+          "id": "vodka",
+          "qty": 40
+        },
+        {
+          "id": "triple_sec",
+          "qty": 15
+        },
+        {
+          "id": "jugo_arandano",
+          "qty": 30
+        },
+        {
+          "id": "jugo_limon",
+          "qty": 15
+        },
+        {
+          "id": "hielo",
+          "qty": 120
+        },
+        {
+          "id": "twist_naranja",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Agita todos los ingredientes con hielo durante 10 segundos.",
+        "Haz un doble colado en la copa coupé fría.",
+        "Perfuma con la cáscara de naranja y úsala como decoración."
+      ],
+      "visual": {
+        "top": "#FF8FA3",
+        "bottom": "#D9406A",
+        "garnish": [
+          "twist"
+        ]
+      }
+    },
+    {
+      "id": "mai_tai",
+      "name": "Mai Tai",
+      "type": "alcohol",
+      "photo": "assets/photos/mai_tai.webp",
+      "description": "Ícono tiki: dos rones, licor de naranja, almendra y limón.",
+      "glass": "rocks",
+      "tools": [
+        "coctelera",
+        "jigger"
+      ],
+      "garnish": "Ramita de menta, gajo de limón y sombrillita.",
+      "ingredients": [
+        {
+          "id": "ron_blanco",
+          "qty": 30
+        },
+        {
+          "id": "ron_oscuro",
+          "qty": 30
+        },
+        {
+          "id": "triple_sec",
+          "qty": 15
+        },
+        {
+          "id": "jarabe_almendra",
+          "qty": 15
+        },
+        {
+          "id": "jugo_limon",
+          "qty": 25
+        },
+        {
+          "id": "hielo",
+          "qty": 180
+        },
+        {
+          "id": "ramita_menta",
+          "qty": 1
+        },
+        {
+          "id": "gajo_limon",
+          "qty": 1
+        },
+        {
+          "id": "sombrilla",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Agita el ron blanco, el licor de naranja, el jarabe de almendra y el limón con hielo.",
+        "Sirve sobre hielo en vaso bajo.",
+        "Termina con el ron oscuro por encima.",
+        "Decora con menta, limón y sombrillita."
+      ],
+      "visual": {
+        "top": "#F7B05B",
+        "bottom": "#B5521F",
+        "garnish": [
+          "mint",
+          "umbrella"
+        ]
+      }
+    },
+    {
+      "id": "paloma",
+      "name": "Paloma",
+      "type": "alcohol",
+      "photo": "assets/photos/paloma.webp",
+      "description": "La favorita de México: tequila y refresco de toronja con limón y sal.",
+      "glass": "highball",
+      "tools": [
+        "jigger"
+      ],
+      "garnish": "Borde de sal y gajo de limón.",
+      "ingredients": [
+        {
+          "id": "tequila",
+          "qty": 50
+        },
+        {
+          "id": "refresco_toronja",
+          "qty": 150
+        },
+        {
+          "id": "jugo_limon",
+          "qty": 15
+        },
+        {
+          "id": "sal",
+          "qty": 2
+        },
+        {
+          "id": "hielo",
+          "qty": 180
+        },
+        {
+          "id": "gajo_limon",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Escarcha con sal la mitad del borde del vaso.",
+        "Llena de hielo y agrega el tequila y el jugo de limón.",
+        "Completa con el refresco de toronja.",
+        "Decora con el gajo de limón."
+      ],
+      "visual": {
+        "top": "#FFE1D6",
+        "bottom": "#F7A99A",
+        "garnish": [
+          "lime"
+        ],
+        "rim": "salt",
+        "bubbles": true
+      }
+    },
+    {
+      "id": "whisky_sour",
+      "name": "Whisky Sour",
+      "type": "alcohol",
+      "photo": "assets/photos/whisky_sour.webp",
+      "description": "Equilibrio perfecto: bourbon, limón, jarabe y unas gotas de amargo.",
+      "glass": "rocks",
+      "tools": [
+        "coctelera",
+        "jigger",
+        "colador"
+      ],
+      "garnish": "Rodaja de naranja y cereza.",
+      "ingredients": [
+        {
+          "id": "whisky",
+          "qty": 50
+        },
+        {
+          "id": "jugo_limon",
+          "qty": 25
+        },
+        {
+          "id": "jarabe_simple",
+          "qty": 20
+        },
+        {
+          "id": "angostura",
+          "qty": 1
+        },
+        {
+          "id": "hielo",
+          "qty": 150
+        },
+        {
+          "id": "rodaja_naranja",
+          "qty": 1
+        },
+        {
+          "id": "cereza",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Agita el whisky, el limón y el jarabe con hielo.",
+        "Cuela sobre vaso bajo con hielo nuevo.",
+        "Añade 2 gotas de amargo de Angostura.",
+        "Decora con naranja y cereza."
+      ],
+      "visual": {
+        "top": "#F6CF7A",
+        "bottom": "#C98A2B",
+        "garnish": [
+          "orange",
+          "cherry"
+        ]
+      }
+    },
+    {
+      "id": "mojito_sin",
+      "name": "Mojito sin alcohol",
+      "type": "sin",
+      "photo": "assets/photos/mojito_sin.webp",
+      "description": "Toda la frescura del mojito, sin alcohol: menta, limón y agua con gas.",
+      "glass": "highball",
+      "tools": [
+        "macerador",
+        "cuchara"
+      ],
+      "garnish": "Ramita de menta y rodaja de limón.",
+      "ingredients": [
+        {
+          "id": "jugo_limon",
+          "qty": 25
+        },
+        {
+          "id": "jarabe_simple",
+          "qty": 25
+        },
+        {
+          "id": "menta",
+          "qty": 8
+        },
+        {
+          "id": "agua_gas",
+          "qty": 150
+        },
+        {
+          "id": "hielo",
+          "qty": 180
+        },
+        {
+          "id": "ramita_menta",
+          "qty": 1
+        },
+        {
+          "id": "rodaja_limon",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Macera la menta con el jarabe y el jugo de limón.",
+        "Llena el vaso de hielo.",
+        "Completa con agua con gas y mezcla.",
+        "Decora con menta y limón."
+      ],
+      "visual": {
+        "top": "#EEF8E2",
+        "bottom": "#BFE3A3",
+        "garnish": [
+          "mint",
+          "lime"
+        ],
+        "straw": true,
+        "bubbles": true
+      }
+    },
+    {
+      "id": "pina_colada_virgen",
+      "name": "Piña Colada sin alcohol",
+      "type": "sin",
+      "photo": "assets/photos/pina_colada_virgen.webp",
+      "description": "Cremosa, tropical y para todas las edades: coco y piña licuados.",
+      "glass": "hurricane",
+      "tools": [
+        "licuadora"
+      ],
+      "garnish": "Triángulo de piña, cereza y sombrillita.",
+      "ingredients": [
+        {
+          "id": "crema_coco",
+          "qty": 60
+        },
+        {
+          "id": "jugo_pina",
+          "qty": 120
+        },
+        {
+          "id": "hielo",
+          "qty": 200
+        },
+        {
+          "id": "rodaja_pina",
+          "qty": 1
+        },
+        {
+          "id": "cereza",
+          "qty": 1
+        },
+        {
+          "id": "sombrilla",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Licúa la crema de coco y el jugo de piña con el hielo.",
+        "Sirve en la copa hurricane.",
+        "Decora con piña, cereza y sombrillita."
+      ],
+      "visual": {
+        "top": "#FFF9EA",
+        "bottom": "#F8E2A8",
+        "garnish": [
+          "pineapple",
+          "umbrella"
+        ],
+        "frozen": true,
+        "straw": true
+      }
+    },
+    {
+      "id": "limonada_tropical",
+      "name": "Limonada tropical",
+      "type": "sin",
+      "photo": "assets/photos/limonada_tropical.webp",
+      "description": "Limón, piña y maracuyá: una limonada con sabor a vacaciones.",
+      "glass": "highball",
+      "tools": [
+        "exprimidor",
+        "cuchara"
+      ],
+      "garnish": "Rodaja de limón.",
+      "ingredients": [
+        {
+          "id": "jugo_limon",
+          "qty": 30
+        },
+        {
+          "id": "jugo_pina",
+          "qty": 60
+        },
+        {
+          "id": "maracuya",
+          "qty": 30
+        },
+        {
+          "id": "jarabe_simple",
+          "qty": 20
+        },
+        {
+          "id": "agua_natural",
+          "qty": 120
+        },
+        {
+          "id": "hielo",
+          "qty": 180
+        },
+        {
+          "id": "rodaja_limon",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Mezcla el jugo de limón, el jugo de piña, la pulpa de maracuyá y el jarabe.",
+        "Agrega el agua fría y mezcla.",
+        "Sirve sobre hielo.",
+        "Decora con una rodaja de limón."
+      ],
+      "visual": {
+        "top": "#FFF3B8",
+        "bottom": "#F6C453",
+        "garnish": [
+          "lime"
+        ],
+        "straw": true
+      }
+    },
+    {
+      "id": "strawberry_lemonade",
+      "name": "Limonada de fresa",
+      "type": "sin",
+      "photo": "assets/photos/strawberry_lemonade.webp",
+      "description": "Limonada rosada con fresas frescas y un toque de agua con gas.",
+      "glass": "highball",
+      "tools": [
+        "licuadora",
+        "cuchara"
+      ],
+      "garnish": "Fresa entera.",
+      "ingredients": [
+        {
+          "id": "fresas",
+          "qty": 60
+        },
+        {
+          "id": "jugo_limon",
+          "qty": 30
+        },
+        {
+          "id": "jarabe_simple",
+          "qty": 25
+        },
+        {
+          "id": "agua_gas",
+          "qty": 120
+        },
+        {
+          "id": "hielo",
+          "qty": 180
+        },
+        {
+          "id": "fresa_deco",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Licúa las fresas con el jugo de limón y el jarabe.",
+        "Sirve sobre hielo.",
+        "Completa con agua con gas y mezcla suavemente.",
+        "Decora con una fresa."
+      ],
+      "visual": {
+        "top": "#FFD0D3",
+        "bottom": "#F07868",
+        "garnish": [
+          "strawberry"
+        ],
+        "straw": true,
+        "bubbles": true
+      }
+    },
+    {
+      "id": "virgin_margarita",
+      "name": "Margarita sin alcohol",
+      "type": "sin",
+      "photo": "assets/photos/virgin_margarita.webp",
+      "description": "Cítrica y con borde de sal, sin alcohol: limón, naranja y agua con gas.",
+      "glass": "margarita",
+      "tools": [
+        "coctelera",
+        "colador"
+      ],
+      "garnish": "Borde de sal y rodaja de limón.",
+      "ingredients": [
+        {
+          "id": "jugo_limon",
+          "qty": 30
+        },
+        {
+          "id": "jugo_naranja",
+          "qty": 60
+        },
+        {
+          "id": "jarabe_simple",
+          "qty": 15
+        },
+        {
+          "id": "agua_gas",
+          "qty": 30
+        },
+        {
+          "id": "sal",
+          "qty": 3
+        },
+        {
+          "id": "hielo",
+          "qty": 150
+        },
+        {
+          "id": "rodaja_limon",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Escarcha la copa con sal.",
+        "Agita el jugo de limón, el de naranja y el jarabe con hielo.",
+        "Cuela en la copa y completa con un toque de agua con gas.",
+        "Decora con la rodaja de limón."
+      ],
+      "visual": {
+        "top": "#F8F7C9",
+        "bottom": "#E6E38A",
+        "garnish": [
+          "lime"
+        ],
+        "rim": "salt"
+      }
+    },
+    {
+      "id": "tropical_sunrise",
+      "name": "Sunrise tropical",
+      "type": "sin",
+      "photo": "assets/photos/tropical_sunrise.webp",
+      "description": "El degradado del sunrise con naranja, piña y granadina.",
+      "glass": "highball",
+      "tools": [
+        "cuchara"
+      ],
+      "garnish": "Rodaja de naranja y cereza.",
+      "ingredients": [
+        {
+          "id": "jugo_naranja",
+          "qty": 90
+        },
+        {
+          "id": "jugo_pina",
+          "qty": 60
+        },
+        {
+          "id": "granadina",
+          "qty": 15
+        },
+        {
+          "id": "hielo",
+          "qty": 180
+        },
+        {
+          "id": "rodaja_naranja",
+          "qty": 1
+        },
+        {
+          "id": "cereza",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Llena el vaso de hielo y agrega los jugos de naranja y piña.",
+        "Vierte la granadina despacio para que baje al fondo.",
+        "Decora con naranja y cereza."
+      ],
+      "visual": {
+        "top": "#FFD45E",
+        "bottom": "#F0505A",
+        "garnish": [
+          "orange",
+          "cherry"
+        ],
+        "straw": true
+      }
+    },
+    {
+      "id": "sandia_fresh",
+      "name": "Refresco de sandía",
+      "type": "sin",
+      "photo": "assets/photos/sandia_fresh.webp",
+      "description": "Sandía licuada con limón y menta: ligera, roja y muy refrescante.",
+      "glass": "highball",
+      "tools": [
+        "licuadora",
+        "tabla"
+      ],
+      "garnish": "Triángulo de sandía.",
+      "ingredients": [
+        {
+          "id": "sandia",
+          "qty": 200
+        },
+        {
+          "id": "jugo_limon",
+          "qty": 20
+        },
+        {
+          "id": "jarabe_simple",
+          "qty": 10
+        },
+        {
+          "id": "menta",
+          "qty": 4
+        },
+        {
+          "id": "agua_gas",
+          "qty": 60
+        },
+        {
+          "id": "hielo",
+          "qty": 150
+        },
+        {
+          "id": "triangulo_sandia",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Licúa la sandía sin semillas con el limón, el jarabe y la menta.",
+        "Cuela si prefieres una textura más fina.",
+        "Sirve sobre hielo y completa con agua con gas.",
+        "Decora con un triángulo de sandía."
+      ],
+      "visual": {
+        "top": "#FFB3B0",
+        "bottom": "#EE5A5F",
+        "garnish": [
+          "watermelon"
+        ],
+        "straw": true
+      }
+    },
+    {
+      "id": "passion_fruit_cooler",
+      "name": "Refresco de maracuyá",
+      "type": "sin",
+      "photo": "assets/photos/passion_fruit_cooler.webp",
+      "description": "Maracuyá intenso con agua con gas y menta: ácido, aromático y burbujeante.",
+      "glass": "highball",
+      "tools": [
+        "cuchara"
+      ],
+      "garnish": "Ramita de menta.",
+      "ingredients": [
+        {
+          "id": "maracuya",
+          "qty": 60
+        },
+        {
+          "id": "jugo_limon",
+          "qty": 10
+        },
+        {
+          "id": "jarabe_simple",
+          "qty": 25
+        },
+        {
+          "id": "agua_gas",
+          "qty": 120
+        },
+        {
+          "id": "hielo",
+          "qty": 180
+        },
+        {
+          "id": "ramita_menta",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Mezcla la pulpa de maracuyá con el limón y el jarabe.",
+        "Agrega hielo y completa con agua con gas.",
+        "Mezcla suavemente.",
+        "Decora con la ramita de menta."
+      ],
+      "visual": {
+        "top": "#FFE07A",
+        "bottom": "#F6A33B",
+        "garnish": [
+          "mint"
+        ],
+        "bubbles": true,
+        "straw": true
+      }
+    },
+    {
+      "id": "coco_paradise",
+      "name": "Paraíso de coco",
+      "type": "sin",
+      "photo": "assets/photos/coco_paradise.webp",
+      "description": "Agua de coco, crema de coco y piña: suave, hidratante y tropical.",
+      "glass": "hurricane",
+      "tools": [
+        "coctelera"
+      ],
+      "garnish": "Triángulo de piña y sombrillita.",
+      "ingredients": [
+        {
+          "id": "agua_coco",
+          "qty": 150
+        },
+        {
+          "id": "crema_coco",
+          "qty": 30
+        },
+        {
+          "id": "jugo_pina",
+          "qty": 60
+        },
+        {
+          "id": "hielo",
+          "qty": 180
+        },
+        {
+          "id": "rodaja_pina",
+          "qty": 1
+        },
+        {
+          "id": "sombrilla",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Agita el agua de coco, la crema de coco y el jugo de piña con hielo.",
+        "Sirve sobre hielo nuevo.",
+        "Decora con piña y sombrillita."
+      ],
+      "visual": {
+        "top": "#FBFAF2",
+        "bottom": "#E8E3C8",
+        "garnish": [
+          "pineapple",
+          "umbrella"
+        ],
+        "straw": true
+      }
+    },
+    {
+      "id": "mango_splash",
+      "name": "Smoothie de mango",
+      "type": "sin",
+      "photo": "assets/photos/mango_splash.webp",
+      "description": "Mango maduro licuado con naranja y limón: dorado y cremoso.",
+      "glass": "hurricane",
+      "tools": [
+        "licuadora",
+        "tabla"
+      ],
+      "garnish": "Rodaja de naranja.",
+      "ingredients": [
+        {
+          "id": "mango",
+          "qty": 120
+        },
+        {
+          "id": "jugo_naranja",
+          "qty": 90
+        },
+        {
+          "id": "jugo_limon",
+          "qty": 15
+        },
+        {
+          "id": "jarabe_simple",
+          "qty": 10
+        },
+        {
+          "id": "hielo",
+          "qty": 150
+        },
+        {
+          "id": "rodaja_naranja",
+          "qty": 1
+        }
+      ],
+      "steps": [
+        "Licúa la pulpa de mango con los jugos, el jarabe y el hielo.",
+        "Sirve en la copa hurricane.",
+        "Decora con la rodaja de naranja."
+      ],
+      "visual": {
+        "top": "#FFD36B",
+        "bottom": "#F6A33B",
+        "garnish": [
+          "orange"
+        ],
+        "frozen": true,
+        "straw": true
+      }
+    }
+  ]
+}

@@ -1,0 +1,95 @@
+{
+  "_info": "Catálogo de ingredientes. 'unit' es la unidad base (ml, g, unidad, hoja). 'package' define el envase comercial en la MISMA unidad base. 'buyAs' convierte un ingrediente de receta en otro artículo de compra con un factor registrado (cantidadArtículo = cantidad × factor). 'unitWeightG' es una regla registrada de peso aproximado por unidad, solo informativa.",
+  "categories": [
+    { "id": "alcohol", "name": "Bebidas alcohólicas", "order": 1 },
+    { "id": "frutas", "name": "Frutas y hierbas", "order": 2 },
+    { "id": "mezcladores", "name": "Jugos, refrescos y agua", "order": 3 },
+    { "id": "complementos", "name": "Jarabes y complementos", "order": 4 },
+    { "id": "hielo", "name": "Hielo", "order": 5 },
+    { "id": "decoracion", "name": "Decoración", "order": 6 },
+    { "id": "utensilios", "name": "Utensilios y desechables", "order": 7 }
+  ],
+  "items": {
+    "ron_blanco":      { "name": "Ron blanco", "category": "alcohol", "unit": "ml", "package": { "size": 750, "label": "botella de 750 ml", "kind": "botella" } },
+    "ron_oscuro":      { "name": "Ron oscuro / añejo", "category": "alcohol", "unit": "ml", "package": { "size": 750, "label": "botella de 750 ml", "kind": "botella" } },
+    "tequila":         { "name": "Tequila blanco", "category": "alcohol", "unit": "ml", "package": { "size": 750, "label": "botella de 750 ml", "kind": "botella" } },
+    "triple_sec":      { "name": "Licor de naranja (triple sec)", "category": "alcohol", "unit": "ml", "package": { "size": 750, "label": "botella de 750 ml", "kind": "botella" } },
+    "gin":             { "name": "Ginebra", "category": "alcohol", "unit": "ml", "package": { "size": 750, "label": "botella de 750 ml", "kind": "botella" } },
+    "vodka":           { "name": "Vodka", "category": "alcohol", "unit": "ml", "package": { "size": 750, "label": "botella de 750 ml", "kind": "botella" } },
+    "cachaca":         { "name": "Cachaza", "category": "alcohol", "unit": "ml", "package": { "size": 1000, "label": "botella de 1 L", "kind": "botella" } },
+    "aperol":          { "name": "Aperol", "category": "alcohol", "unit": "ml", "package": { "size": 750, "label": "botella de 750 ml", "kind": "botella" } },
+    "prosecco":        { "name": "Prosecco / vino espumoso", "category": "alcohol", "unit": "ml", "package": { "size": 750, "label": "botella de 750 ml", "kind": "botella" } },
+    "whisky":          { "name": "Whisky bourbon", "category": "alcohol", "unit": "ml", "package": { "size": 750, "label": "botella de 750 ml", "kind": "botella" } },
+    "licor_durazno":   { "name": "Licor de durazno", "category": "alcohol", "unit": "ml", "package": { "size": 750, "label": "botella de 750 ml", "kind": "botella" } },
+
+    "limon":           { "name": "Limón verde", "category": "frutas", "unit": "unidad", "unitWeightG": 70, "package": { "size": 14, "label": "bolsa de 1 kg (aprox. 14 u.)", "kind": "paquete" } },
+    "naranja":         { "name": "Naranja", "category": "frutas", "unit": "unidad", "unitWeightG": 200, "package": { "size": 10, "label": "bolsa de 2 kg (aprox. 10 u.)", "kind": "paquete" } },
+    "fresas":          { "name": "Fresas", "category": "frutas", "unit": "g", "package": { "size": 500, "label": "caja de 500 g", "kind": "paquete" } },
+    "pina":            { "name": "Piña fresca", "category": "frutas", "unit": "g", "package": { "size": 1000, "label": "piña entera (aprox. 1 kg de pulpa)", "kind": "unidad" } },
+    "menta":           { "name": "Hierbabuena / menta", "category": "frutas", "unit": "hoja", "package": { "size": 60, "label": "manojo (aprox. 60 hojas)", "kind": "paquete" } },
+    "sandia":          { "name": "Sandía", "category": "frutas", "unit": "g", "package": { "size": 4000, "label": "sandía entera (aprox. 4 kg de pulpa)", "kind": "unidad" } },
+    "mango":           { "name": "Mango maduro", "category": "frutas", "unit": "g", "package": { "size": 300, "label": "mango (aprox. 300 g de pulpa)", "kind": "unidad" } },
+    "maracuya":        { "name": "Pulpa de maracuyá", "category": "frutas", "unit": "g", "package": { "size": 500, "label": "paquete de 500 g", "kind": "paquete" } },
+
+    "jugo_limon":      { "name": "Jugo de limón fresco", "category": "frutas", "unit": "ml", "buyAs": { "item": "limon", "factor": 0.03333333333333333, "rule": "1 limón rinde aprox. 30 ml de jugo" } },
+    "gajo_limon":      { "name": "Gajo de limón", "category": "decoracion", "unit": "unidad", "buyAs": { "item": "limon", "factor": 0.125, "rule": "1 limón = 8 gajos" } },
+    "rodaja_limon":    { "name": "Rodaja de limón", "category": "decoracion", "unit": "unidad", "buyAs": { "item": "limon", "factor": 0.16666666666666666, "rule": "1 limón = 6 rodajas" } },
+    "rodaja_naranja":  { "name": "Rodaja de naranja", "category": "decoracion", "unit": "unidad", "buyAs": { "item": "naranja", "factor": 0.16666666666666666, "rule": "1 naranja = 6 rodajas" } },
+    "twist_naranja":   { "name": "Cáscara de naranja (twist)", "category": "decoracion", "unit": "unidad", "buyAs": { "item": "naranja", "factor": 0.1, "rule": "1 naranja = 10 tiras de cáscara" } },
+    "rodaja_pina":     { "name": "Triángulo de piña", "category": "decoracion", "unit": "unidad", "buyAs": { "item": "pina", "factor": 40, "rule": "1 triángulo de piña = aprox. 40 g" } },
+    "fresa_deco":      { "name": "Fresa entera (decoración)", "category": "decoracion", "unit": "unidad", "buyAs": { "item": "fresas", "factor": 15, "rule": "1 fresa = aprox. 15 g" } },
+    "triangulo_sandia":{ "name": "Triángulo de sandía", "category": "decoracion", "unit": "unidad", "buyAs": { "item": "sandia", "factor": 40, "rule": "1 triángulo de sandía = aprox. 40 g" } },
+    "ramita_menta":    { "name": "Ramita de menta", "category": "decoracion", "unit": "unidad", "buyAs": { "item": "menta", "factor": 4, "rule": "1 ramita = aprox. 4 hojas" } },
+
+    "agua_tonica":     { "name": "Agua tónica", "category": "mezcladores", "unit": "ml", "package": { "size": 350, "label": "lata de 350 ml", "kind": "lata" } },
+    "ginger_beer":     { "name": "Ginger beer", "category": "mezcladores", "unit": "ml", "package": { "size": 350, "label": "lata de 350 ml", "kind": "lata" } },
+    "refresco_cola":   { "name": "Refresco de cola", "category": "mezcladores", "unit": "ml", "package": { "size": 2000, "label": "botella de 2 L", "kind": "botella" } },
+    "refresco_toronja":{ "name": "Refresco de toronja", "category": "mezcladores", "unit": "ml", "package": { "size": 2000, "label": "botella de 2 L", "kind": "botella" } },
+    "agua_gas":        { "name": "Agua mineral con gas", "category": "mezcladores", "unit": "ml", "package": { "size": 1500, "label": "botella de 1,5 L", "kind": "botella" } },
+    "agua_natural":    { "name": "Agua natural fría (para la preparación)", "category": "mezcladores", "unit": "ml", "package": { "size": 1500, "label": "botella de 1,5 L", "kind": "botella" } },
+    "agua_coco":       { "name": "Agua de coco", "category": "mezcladores", "unit": "ml", "package": { "size": 1000, "label": "envase de 1 L", "kind": "envase" } },
+    "jugo_naranja":    { "name": "Jugo de naranja", "category": "mezcladores", "unit": "ml", "package": { "size": 1000, "label": "envase de 1 L", "kind": "envase" } },
+    "jugo_pina":       { "name": "Jugo de piña", "category": "mezcladores", "unit": "ml", "package": { "size": 1000, "label": "envase de 1 L", "kind": "envase" } },
+    "jugo_arandano":   { "name": "Jugo de arándano", "category": "mezcladores", "unit": "ml", "package": { "size": 1000, "label": "envase de 1 L", "kind": "envase" } },
+    "agua_hidratacion":{ "name": "Agua para hidratar a los invitados", "category": "mezcladores", "unit": "ml", "package": { "size": 1500, "label": "botella de 1,5 L", "kind": "botella" } },
+
+    "jarabe_simple":   { "name": "Jarabe simple (natural)", "category": "complementos", "unit": "ml", "package": { "size": 750, "label": "botella de 750 ml", "kind": "botella" } },
+    "granadina":       { "name": "Granadina", "category": "complementos", "unit": "ml", "package": { "size": 750, "label": "botella de 750 ml", "kind": "botella" } },
+    "jarabe_almendra": { "name": "Jarabe de almendra (orgeat)", "category": "complementos", "unit": "ml", "package": { "size": 750, "label": "botella de 750 ml", "kind": "botella" } },
+    "crema_coco":      { "name": "Crema de coco", "category": "complementos", "unit": "ml", "package": { "size": 400, "label": "lata de 400 ml", "kind": "lata" } },
+    "azucar":          { "name": "Azúcar", "category": "complementos", "unit": "g", "package": { "size": 1000, "label": "paquete de 1 kg", "kind": "paquete" } },
+    "sal":             { "name": "Sal para escarchar", "category": "complementos", "unit": "g", "package": { "size": 500, "label": "paquete de 500 g", "kind": "paquete" } },
+    "angostura":       { "name": "Amargo de Angostura", "category": "complementos", "unit": "ml", "package": { "size": 200, "label": "frasco de 200 ml", "kind": "botella" } },
+
+    "hielo":           { "name": "Hielo en cubos", "category": "hielo", "unit": "g", "package": { "size": 3000, "label": "bolsa de 3 kg", "kind": "bolsa" } },
+
+    "cereza":          { "name": "Cerezas en almíbar", "category": "decoracion", "unit": "unidad", "package": { "size": 30, "label": "frasco (aprox. 30 u.)", "kind": "paquete" } },
+    "sombrilla":       { "name": "Sombrillitas para cócteles", "category": "decoracion", "unit": "unidad", "package": { "size": 50, "label": "paquete de 50 u.", "kind": "paquete" } },
+    "romero":          { "name": "Ramita de romero", "category": "decoracion", "unit": "unidad", "package": { "size": 10, "label": "manojo (aprox. 10 ramitas)", "kind": "paquete" } },
+
+    "pajitas":         { "name": "Pajitas / popotes", "category": "utensilios", "unit": "unidad", "package": { "size": 100, "label": "paquete de 100 u.", "kind": "paquete" } },
+    "servilletas":     { "name": "Servilletas de cóctel", "category": "utensilios", "unit": "unidad", "package": { "size": 100, "label": "paquete de 100 u.", "kind": "paquete" } },
+    "vasos":           { "name": "Vasos desechables o reutilizables", "category": "utensilios", "unit": "unidad", "package": { "size": 50, "label": "paquete de 50 u.", "kind": "paquete" } }
+  },
+  "equipment": {
+    "coctelera":  { "name": "Coctelera" },
+    "jigger":     { "name": "Medidor (jigger)" },
+    "colador":    { "name": "Colador de coctelería" },
+    "macerador":  { "name": "Macerador (muddler)" },
+    "licuadora":  { "name": "Licuadora" },
+    "cuchara":    { "name": "Cuchara bailarina" },
+    "hielera":    { "name": "Hielera o nevera portátil" },
+    "exprimidor": { "name": "Exprimidor de cítricos" },
+    "tabla":      { "name": "Tabla y cuchillo" }
+  },
+  "glasses": {
+    "highball":  { "name": "Vaso alto (highball)" },
+    "rocks":     { "name": "Vaso bajo (old fashioned)" },
+    "coupe":     { "name": "Copa coupé" },
+    "margarita": { "name": "Copa margarita" },
+    "hurricane": { "name": "Copa hurricane" },
+    "balon":     { "name": "Copa balón" },
+    "vino":      { "name": "Copa de vino" },
+    "mule":      { "name": "Taza de cobre" }
+  }
+}

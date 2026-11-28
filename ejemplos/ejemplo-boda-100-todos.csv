@@ -1,0 +1,63 @@
+﻿Cocktail Planner Pro — Lista de compras
+Evento;Boda de Camila y Andrés
+Invitados;100;Duración (h);8;Cócteles estimados;880
+Margen de seguridad (%);15;Moneda;USD
+
+Categoría;Producto;Cantidad necesaria;Envase;Cantidad a comprar;Precio por envase;Subtotal;Comprado
+Bebidas alcohólicas;Aperol;3,04 L;botella de 750 ml;5;;;No
+Bebidas alcohólicas;Cachaza;3,04 L;botella de 1 L;4;;;No
+Bebidas alcohólicas;Ginebra;2,53 L;botella de 750 ml;4;;;No
+Bebidas alcohólicas;Licor de durazno;1,01 L;botella de 750 ml;2;;;No
+Bebidas alcohólicas;Licor de naranja (triple sec);2,78 L;botella de 750 ml;4;;;No
+Bebidas alcohólicas;Prosecco / vino espumoso;4,55 L;botella de 750 ml;7;;;No
+Bebidas alcohólicas;Ron blanco;9,11 L;botella de 750 ml;13;12,90;167,70;No
+Bebidas alcohólicas;Ron oscuro / añejo;4,05 L;botella de 750 ml;6;;;No
+Bebidas alcohólicas;Tequila blanco;7,34 L;botella de 750 ml;10;22,00;220,00;No
+Bebidas alcohólicas;Vodka;6,58 L;botella de 750 ml;9;;;No
+Bebidas alcohólicas;Whisky bourbon;2,53 L;botella de 750 ml;4;;;No
+Frutas y hierbas;Fresas;7,72 kg;caja de 500 g;16;;;No
+Frutas y hierbas;Hierbabuena / menta;1518 hojas;manojo (aprox. 60 hojas);26;;;No
+Frutas y hierbas;Limón verde;553 unidades;bolsa de 1 kg (aprox. 14 u.);40;;;No
+Frutas y hierbas;Mango maduro;3,04 kg;mango (aprox. 300 g de pulpa);11;;;No
+Frutas y hierbas;Naranja;48 unidades;bolsa de 2 kg (aprox. 10 u.);5;;;No
+Frutas y hierbas;Piña fresca;4,05 kg;piña entera (aprox. 1 kg de pulpa);5;;;No
+Frutas y hierbas;Pulpa de maracuyá;2,28 kg;paquete de 500 g;5;;;No
+Frutas y hierbas;Sandía;6,07 kg;sandía entera (aprox. 4 kg de pulpa);2;;;No
+Jugos, refrescos y agua;Agua de coco;3,79 L;envase de 1 L;4;;;No
+Jugos, refrescos y agua;Agua mineral con gas;16,7 L;botella de 1,5 L;12;;;No
+Jugos, refrescos y agua;Agua natural fría (para la preparación);3,04 L;botella de 1,5 L;3;;;No
+Jugos, refrescos y agua;Agua para hidratar a los invitados;115 L;botella de 1,5 L;77;;;No
+Jugos, refrescos y agua;Agua tónica;7,59 L;lata de 350 ml;22;;;No
+Jugos, refrescos y agua;Ginger beer;6,07 L;lata de 350 ml;18;;;No
+Jugos, refrescos y agua;Jugo de arándano;4,55 L;envase de 1 L;5;;;No
+Jugos, refrescos y agua;Jugo de naranja;13,66 L;envase de 1 L;14;;;No
+Jugos, refrescos y agua;Jugo de piña;12,14 L;envase de 1 L;13;;;No
+Jugos, refrescos y agua;Refresco de cola;6,07 L;botella de 2 L;4;;;No
+Jugos, refrescos y agua;Refresco de toronja;7,59 L;botella de 2 L;4;;;No
+Jarabes y complementos;Amargo de Angostura;51 ml;frasco de 200 ml;1;;;No
+Jarabes y complementos;Azúcar;759 g;paquete de 1 kg;1;;;No
+Jarabes y complementos;Crema de coco;4,55 L;lata de 400 ml;12;;;No
+Jarabes y complementos;Granadina;1,14 L;botella de 750 ml;2;;;No
+Jarabes y complementos;Jarabe de almendra (orgeat);759 ml;botella de 750 ml;2;;;No
+Jarabes y complementos;Jarabe simple (natural);6,58 L;botella de 750 ml;9;;;No
+Jarabes y complementos;Sal para escarchar;329 g;paquete de 500 g;1;;;No
+Hielo;Hielo en cubos;207,8 kg;bolsa de 3 kg;70;2,50;175,00;No
+Decoración;Cerezas en almíbar;203 unidades;frasco (aprox. 30 u.);7;;;No
+Decoración;Ramita de romero;51 unidades;manojo (aprox. 10 ramitas);6;;;No
+Decoración;Sombrillitas para cócteles;102 unidades;paquete de 50 u.;3;;;No
+Utensilios y desechables;Pajitas / popotes;481 unidades;paquete de 100 u.;5;;;No
+Utensilios y desechables;Servilletas de cóctel;1012 unidades;paquete de 100 u.;11;;;No
+Utensilios y desechables;Vasos desechables o reutilizables;230 unidades;paquete de 50 u.;5;;;No
+
+Subtotal;Bebidas alcohólicas;;;;;387,70
+Subtotal;Frutas y hierbas;;;;;0,00
+Subtotal;Jugos, refrescos y agua;;;;;0,00
+Subtotal;Jarabes y complementos;;;;;0,00
+Subtotal;Hielo;;;;;175,00
+Subtotal;Decoración;;;;;0,00
+Subtotal;Utensilios y desechables;;;;;0,00
+TOTAL;;;;;;562,70
+Costo por invitado;;;;;;5,63
+Costo por cóctel;;;;;;0,64
+
+Las cantidades son estimaciones. Ajústalas según tu público. Bebe con moderación.

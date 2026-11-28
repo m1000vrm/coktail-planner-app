@@ -1,0 +1,38 @@
+﻿Cocktail Planner Pro — Lista de compras
+Evento;Cumpleaños de Sofía
+Invitados;50;Duración (h);4;Cócteles estimados;150
+Margen de seguridad (%);10;Moneda;USD
+
+Categoría;Producto;Cantidad necesaria;Envase;Cantidad a comprar;Precio por envase;Subtotal;Comprado
+Bebidas alcohólicas;Ginebra;1,65 L;botella de 750 ml;3;18,90;56,70;Sí
+Bebidas alcohólicas;Licor de naranja (triple sec);825 ml;botella de 750 ml;2;14,90;29,80;No
+Bebidas alcohólicas;Ron blanco;3,3 L;botella de 750 ml;6;12,90;77,40;No
+Bebidas alcohólicas;Tequila blanco;1,65 L;botella de 750 ml;3;22,00;66,00;No
+Frutas y hierbas;Hierbabuena / menta;990 hojas;manojo (aprox. 60 hojas);17;1,00;17,00;No
+Frutas y hierbas;Limón verde;141 unidades;bolsa de 1 kg (aprox. 14 u.);11;2,00;22,00;No
+Frutas y hierbas;Pulpa de maracuyá;495 g;paquete de 500 g;1;;;No
+Jugos, refrescos y agua;Agua mineral con gas;6,44 L;botella de 1,5 L;5;;;No
+Jugos, refrescos y agua;Agua natural fría (para la preparación);1,98 L;botella de 1,5 L;2;;;No
+Jugos, refrescos y agua;Agua para hidratar a los invitados;27,5 L;botella de 1,5 L;19;;;No
+Jugos, refrescos y agua;Agua tónica;4,95 L;lata de 350 ml;15;1,20;18,00;No
+Jugos, refrescos y agua;Jugo de piña;990 ml;envase de 1 L;1;;;No
+Jarabes y complementos;Jarabe simple (natural);2,39 L;botella de 750 ml;4;;;No
+Jarabes y complementos;Sal para escarchar;99 g;paquete de 500 g;1;;;No
+Hielo;Hielo en cubos;45,87 kg;bolsa de 3 kg;16;2,50;40,00;Sí
+Decoración;Ramita de romero;33 unidades;manojo (aprox. 10 ramitas);4;;;No
+Utensilios y desechables;Pajitas / popotes;99 unidades;paquete de 100 u.;1;;;No
+Utensilios y desechables;Servilletas de cóctel;165 unidades;paquete de 100 u.;2;;;No
+Utensilios y desechables;Vasos desechables o reutilizables;110 unidades;paquete de 50 u.;3;;;No
+
+Subtotal;Bebidas alcohólicas;;;;;229,90
+Subtotal;Frutas y hierbas;;;;;39,00
+Subtotal;Jugos, refrescos y agua;;;;;18,00
+Subtotal;Jarabes y complementos;;;;;0,00
+Subtotal;Hielo;;;;;40,00
+Subtotal;Decoración;;;;;0,00
+Subtotal;Utensilios y desechables;;;;;0,00
+TOTAL;;;;;;326,90
+Costo por invitado;;;;;;6,54
+Costo por cóctel;;;;;;2,18
+
+Las cantidades son estimaciones. Ajústalas según tu público. Bebe con moderación.

@@ -1,0 +1,299 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cocktail Planner Pro</title>
+  <meta name="description" content="Planifica el bar de cócteles de tu evento: tragos, lista de compras consolidada, hielo y presupuesto en tu moneda.">
+  <meta name="theme-color" content="#174E3A">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Saltar al contenido</a>
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <button class="brand" type="button" data-go="inicio" aria-label="Cocktail Planner Pro, ir al inicio">
+        <span class="brand__mark" data-logo></span>
+        <span class="brand__name">Cocktail Planner <em>Pro</em></span>
+      </button>
+      <nav class="stepper" aria-label="Pasos del plan">
+        <ol>
+          <li><button type="button" data-go="evento"><span class="stepper__n">1</span><span class="stepper__t">Evento</span></button></li>
+          <li><button type="button" data-go="cocteles"><span class="stepper__n">2</span><span class="stepper__t">Cócteles</span></button></li>
+          <li><button type="button" data-go="proporciones"><span class="stepper__n">3</span><span class="stepper__t">Proporciones</span></button></li>
+          <li><button type="button" data-go="resultados"><span class="stepper__n">4</span><span class="stepper__t">Resultados</span></button></li>
+          <li><button type="button" data-go="lista"><span class="stepper__n">5</span><span class="stepper__t">Compras</span></button></li>
+        </ol>
+      </nav>
+    </div>
+    <div class="progress" aria-hidden="true"><span data-progress></span></div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- INICIO -->
+    <section class="view view--home" data-view="inicio" aria-labelledby="home-title">
+      <div class="hero">
+        <div class="hero__copy">
+          <p class="eyebrow">Planificador de bar para eventos</p>
+          <h1 id="home-title">Tu bar de cócteles, <span class="hl">calculado al detalle.</span></h1>
+          <p class="lead">Dinos cuántos invitados vienen y qué quieres servir. Te mostramos cuántas botellas, frutas, hielo y latas comprar, con el presupuesto en tu moneda.</p>
+          <div class="hero__actions">
+            <button class="btn btn--accent btn--lg" type="button" data-action="start">Planificar mi evento</button>
+            <button class="btn btn--ghost btn--lg" type="button" data-action="resume" hidden>Continuar mi plan</button>
+          </div>
+          <ul class="hero__facts">
+            <li><strong>25</strong> recetas profesionales</li>
+            <li><strong>7</strong> categorías de compra</li>
+            <li><strong>8</strong> monedas</li>
+          </ul>
+        </div>
+        <div class="hero__art" aria-hidden="true" data-hero-art></div>
+      </div>
+
+      <div class="how">
+        <h2 class="section-title">Cómo funciona</h2>
+        <ol class="how__grid">
+          <li class="how__item"><span class="how__n">01</span><h3>Describe tu evento</h3><p>Invitados, duración, tipo de celebración y cuánto suelen beber.</p></li>
+          <li class="how__item"><span class="how__n">02</span><h3>Elige tus cócteles</h3><p>Con y sin alcohol, y define cuánto representa cada uno en tu bar.</p></li>
+          <li class="how__item"><span class="how__n">03</span><h3>Recibe tu lista</h3><p>Ingredientes sumados y convertidos en botellas, latas, bolsas y paquetes.</p></li>
+          <li class="how__item"><span class="how__n">04</span><h3>Compra y comparte</h3><p>Anota tus precios, marca lo que ya compraste y descarga en PDF o CSV.</p></li>
+        </ol>
+      </div>
+
+      <aside class="note note--responsible">
+        <div class="note__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><path d="M12 3c3 4 6 7.5 6 11a6 6 0 0 1-12 0c0-3.5 3-7 6-11Z" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></div>
+        <div>
+          <strong>Celebra con responsabilidad.</strong>
+          <p>Los cálculos son estimaciones para planificar las compras, no una meta de consumo. Ofrece siempre agua y opciones sin alcohol y organiza el regreso seguro de tus invitados.</p>
+        </div>
+      </aside>
+    </section>
+
+    <!-- PASO 1: EVENTO -->
+    <section class="view" data-view="evento" aria-labelledby="ev-title" hidden>
+      <header class="view__head">
+        <p class="eyebrow">Paso 1 de 5</p>
+        <h1 id="ev-title">Datos del evento</h1>
+        <p class="lead">Con esto estimamos cuántos cócteles se servirán.</p>
+      </header>
+
+      <form class="panel form" id="event-form" novalidate>
+        <div class="field field--full">
+          <label for="ev-name">Nombre del evento <span class="opt">(opcional)</span></label>
+          <input id="ev-name" name="name" type="text" maxlength="60" placeholder="Ej.: Cumpleaños de Sofía" autocomplete="off">
+        </div>
+
+        <div class="field">
+          <label for="ev-guests">Número de invitados</label>
+          <div class="counter">
+            <button type="button" class="counter__btn" data-step="guests" data-delta="-5" aria-label="Restar 5 invitados">−</button>
+            <input id="ev-guests" name="guests" type="number" inputmode="numeric" min="1" max="5000" step="1" required aria-describedby="err-guests">
+            <button type="button" class="counter__btn" data-step="guests" data-delta="5" aria-label="Sumar 5 invitados">+</button>
+          </div>
+          <p class="error" id="err-guests" role="alert"></p>
+        </div>
+
+        <div class="field">
+          <label for="ev-hours">Duración del evento</label>
+          <div class="chips" role="group" aria-label="Duraciones rápidas" data-hours-chips>
+            <button type="button" class="chip" data-hours="2">2 h</button>
+            <button type="button" class="chip" data-hours="3">3 h</button>
+            <button type="button" class="chip" data-hours="4">4 h</button>
+            <button type="button" class="chip" data-hours="6">6 h</button>
+            <button type="button" class="chip" data-hours="8">8 h</button>
+          </div>
+          <div class="input-suffix">
+            <input id="ev-hours" name="hours" type="number" inputmode="decimal" min="1" max="24" step="0.5" required aria-describedby="err-hours">
+            <span>horas</span>
+          </div>
+          <p class="error" id="err-hours" role="alert"></p>
+        </div>
+
+        <fieldset class="field field--full">
+          <legend>Tipo de celebración</legend>
+          <div class="tiles tiles--types" data-types></div>
+          <p class="error" id="err-type" role="alert"></p>
+        </fieldset>
+
+        <fieldset class="field field--full">
+          <legend>Perfil de consumo</legend>
+          <div class="tiles tiles--profiles" data-profiles></div>
+          <p class="error" id="err-profile" role="alert"></p>
+        </fieldset>
+
+        <div class="field">
+          <label for="ev-alcohol">Invitados que beberán alcohol <output data-out="alcoholPct"></output></label>
+          <input id="ev-alcohol" name="alcoholPct" type="range" min="0" max="100" step="5" aria-describedby="hint-alcohol err-alcoholPct">
+          <p class="hint" id="hint-alcohol">Los demás tomarán cócteles sin alcohol.</p>
+          <p class="error" id="err-alcoholPct" role="alert"></p>
+        </div>
+
+        <div class="field">
+          <label for="ev-margin">Margen de seguridad <output data-out="marginPct"></output></label>
+          <input id="ev-margin" name="marginPct" type="range" min="0" max="50" step="5" aria-describedby="hint-margin err-marginPct">
+          <p class="hint" id="hint-margin">Compra un poco más para imprevistos. Recomendado: 10 %.</p>
+          <p class="error" id="err-marginPct" role="alert"></p>
+        </div>
+
+        <details class="advanced field--full">
+          <summary>Parámetros avanzados <span class="opt">(estimaciones editables)</span></summary>
+          <div class="advanced__body">
+            <p class="hint">Valores de referencia para planificar. Ajústalos según conozcas a tus invitados.</p>
+            <div class="advanced__grid" data-advanced></div>
+            <button type="button" class="btn btn--text" data-action="reset-params">Restaurar valores de referencia</button>
+          </div>
+        </details>
+      </form>
+
+      <div class="actionbar">
+        <div class="actionbar__info"><span class="actionbar__big" data-live-drinks>—</span><span class="actionbar__small">cócteles estimados</span></div>
+        <div class="actionbar__btns">
+          <button class="btn btn--ghost" type="button" data-go="inicio">Volver</button>
+          <button class="btn btn--primary" type="button" data-action="to-cocktails">Elegir cócteles</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PASO 2: CÓCTELES -->
+    <section class="view" data-view="cocteles" aria-labelledby="ck-title" hidden>
+      <header class="view__head">
+        <p class="eyebrow">Paso 2 de 5</p>
+        <h1 id="ck-title">Elige los cócteles de tu bar</h1>
+        <p class="lead">Recomendamos de 3 a 6 opciones, con al menos una sin alcohol.</p>
+      </header>
+
+      <div class="toolbar">
+        <div class="segmented" role="tablist" aria-label="Filtrar por tipo">
+          <button type="button" role="tab" class="is-active" aria-selected="true" data-filter="todos">Todos</button>
+          <button type="button" role="tab" aria-selected="false" data-filter="alcohol">Con alcohol</button>
+          <button type="button" role="tab" aria-selected="false" data-filter="sin">Sin alcohol</button>
+        </div>
+        <label class="search">
+          <span class="sr-only">Buscar cóctel</span>
+          <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="11" cy="11" r="7" fill="none" stroke="currentColor" stroke-width="2"/><path d="m20 20-3.5-3.5" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <input type="search" placeholder="Buscar por nombre o ingrediente" data-search>
+        </label>
+      </div>
+
+      <div class="catalog" data-catalog></div>
+      <p class="empty" data-catalog-empty hidden>No encontramos cócteles con esa búsqueda.</p>
+      <p class="error error--block" id="err-selection" role="alert"></p>
+
+      <div class="actionbar">
+        <div class="actionbar__info"><span class="actionbar__big" data-sel-count>0</span><span class="actionbar__small" data-sel-detail>seleccionados</span></div>
+        <div class="actionbar__btns">
+          <button class="btn btn--ghost" type="button" data-go="evento">Volver</button>
+          <button class="btn btn--primary" type="button" data-action="to-proportions">Definir proporciones</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PASO 3: PROPORCIONES -->
+    <section class="view" data-view="proporciones" aria-labelledby="pr-title" hidden>
+      <header class="view__head">
+        <p class="eyebrow">Paso 3 de 5</p>
+        <h1 id="pr-title">¿Cuánto de cada cóctel?</h1>
+        <p class="lead">Ajusta la popularidad de cada receta. Los tragos se reparten dentro de su grupo (con o sin alcohol).</p>
+      </header>
+      <div class="proportions" data-proportions></div>
+      <div class="actionbar">
+        <div class="actionbar__info"><span class="actionbar__big" data-prop-total>—</span><span class="actionbar__small">cócteles en total</span></div>
+        <div class="actionbar__btns">
+          <button class="btn btn--ghost" type="button" data-go="cocteles">Volver</button>
+          <button class="btn btn--primary" type="button" data-action="calculate">
+            <span class="btn__label">Calcular mi lista</span><span class="spinner" aria-hidden="true"></span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- PASO 4: RESULTADOS -->
+    <section class="view" data-view="resultados" aria-labelledby="rs-title" hidden>
+      <header class="view__head view__head--row">
+        <div>
+          <p class="eyebrow">Paso 4 de 5</p>
+          <h1 id="rs-title">Tu plan de bar</h1>
+          <p class="lead" data-result-sub></p>
+        </div>
+        <div class="view__head-actions">
+          <button class="btn btn--ghost" type="button" data-go="evento">Editar datos</button>
+          <button class="btn btn--primary" type="button" data-go="lista">Ir a compras y presupuesto</button>
+        </div>
+      </header>
+      <div data-results></div>
+    </section>
+
+    <!-- PASO 5: LISTA -->
+    <section class="view" data-view="lista" aria-labelledby="ls-title" hidden>
+      <header class="view__head view__head--row">
+        <div>
+          <p class="eyebrow">Paso 5 de 5</p>
+          <h1 id="ls-title">Lista de compras y presupuesto</h1>
+          <p class="lead">Ingresa tus propios precios por envase. No usamos precios de mercado.</p>
+        </div>
+        <label class="currency">
+          <span>Moneda</span>
+          <select data-currency></select>
+        </label>
+      </header>
+
+      <div class="shop">
+        <div class="shop__list" data-shop></div>
+        <aside class="shop__side">
+          <div class="panel summary" data-summary></div>
+          <div class="panel exports">
+            <h2 class="panel__title">Exportar y compartir</h2>
+            <div class="exports__grid">
+              <button class="btn btn--primary" type="button" data-action="pdf">
+                <span class="btn__label">Descargar PDF</span><span class="spinner" aria-hidden="true"></span>
+              </button>
+              <button class="btn btn--ghost" type="button" data-action="csv">Descargar CSV</button>
+              <button class="btn btn--ghost" type="button" data-action="print">Imprimir</button>
+              <button class="btn btn--ghost" type="button" data-action="share">Compartir</button>
+            </div>
+          </div>
+          <button class="btn btn--text btn--danger" type="button" data-action="restart">Empezar de nuevo</button>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__inner">
+      <span class="footer__brand" data-logo-sm></span>
+      <p>Cocktail Planner Pro · Las cantidades son estimaciones para planificar las compras. Bebe con moderación, ofrece agua y opciones sin alcohol. Prohibida la venta de bebidas alcohólicas a menores de edad.</p>
+    </div>
+  </footer>
+
+  <!-- Modal receta -->
+  <dialog class="modal" id="recipe-modal" aria-labelledby="rm-title">
+    <div class="modal__inner" data-recipe-body></div>
+  </dialog>
+
+  <!-- Confirmación -->
+  <dialog class="modal modal--sm" id="confirm-modal" aria-labelledby="cm-title">
+    <form method="dialog" class="modal__inner confirm">
+      <h2 id="cm-title" data-confirm-title>¿Empezar de nuevo?</h2>
+      <p data-confirm-text>Se borrarán los datos del evento, los cócteles, los precios y los artículos marcados como comprados.</p>
+      <div class="confirm__btns">
+        <button class="btn btn--ghost" value="cancel">Cancelar</button>
+        <button class="btn btn--danger-solid" value="ok">Sí, empezar de nuevo</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="toasts" aria-live="polite" aria-atomic="true" data-toasts></div>
+  <div id="print-report" aria-hidden="true"></div>
+
+  <noscript><p class="noscript">Cocktail Planner Pro necesita JavaScript activado.</p></noscript>
+  <!-- Versión empaquetada: funciona abriendo el archivo directamente y en un hosting. Genérala de nuevo con: node tools/build-bundle.mjs -->
+  <script src="js/app.bundle.js" defer></script>
+</body>
+</html>
